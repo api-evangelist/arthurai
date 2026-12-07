@@ -72,7 +72,7 @@ Arthur is an enterprise AI governance and observability platform — an "AI cont
 
 Everything profiled for ArthurAI is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/arthurai/](https://apis.io/providers/arthurai/)** — or go straight to one of the APIs or properties below.
 
-### APIs (68)
+### APIs (72)
 
 - [ArthurAI Agent Discovery API](https://apis.io/apis/arthurai/arthurai-agent-discovery-api/) — The Agent Discovery API from ArthurAI — 2 operation(s) for agent discovery.
 - [ArthurAI Agentic Experiments API](https://apis.io/apis/arthurai/arthurai-agentic-experiments-api/) — The Agentic Experiments API from ArthurAI — 4 operation(s) for agentic experiments.
@@ -142,6 +142,10 @@ Everything profiled for ArthurAI is published on APIs.io rather than in this rep
 - [ArthurAI Users V1 API](https://apis.io/apis/arthurai/arthurai-users-v1-api/) — The Users V1 API from ArthurAI — 8 operation(s) for users v1.
 - [ArthurAI Webhooks V1 API](https://apis.io/apis/arthurai/arthurai-webhooks-v1-api/) — The Webhooks V1 API from ArthurAI — 3 operation(s) for webhooks v1.
 - [ArthurAI Workspaces V1 API](https://apis.io/apis/arthurai/arthurai-workspaces-v1-api/) — The Workspaces V1 API from ArthurAI — 3 operation(s) for workspaces v1.
+- [ArthurAI Dashboards V1 API](https://apis.io/apis/arthurai/arthurai-dashboards-v1-api/) — The Dashboards V1 API from ArthurAI — 3 operation(s) for dashboards v1.
+- [ArthurAI Discovery Runs V1 API](https://apis.io/apis/arthurai/arthurai-discovery-runs-v1-api/) — The Discovery Runs V1 API from ArthurAI — 4 operation(s) for discovery runs v1.
+- [ArthurAI Discovery Sources V1 API](https://apis.io/apis/arthurai/arthurai-discovery-sources-v1-api/) — The Discovery Sources V1 API from ArthurAI — 14 operation(s) for discovery sources v1.
+- [ArthurAI Validation API](https://apis.io/apis/arthurai/arthurai-validation-api/) — Endpoints to run guardrail rules against a prompt and its response. Task validation (`/tasks/{task_id}/validate_prompt`,…
 
 ### Published properties
 
@@ -158,6 +162,49 @@ Event-driven and webhook contracts.
 Model Context Protocol servers that expose the API to agents.
 
 - [arthur-engine](https://apis.io/servers/arthurai/arthur-engine/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [ArthurAI Agentic Access](https://apis.io/agentic-access/arthurai/arthurai-agentic-access/)
+
+#### JSON Schema (120)
+
+The data models the API reads and writes.
+
+- [AgentRegistrationResponse](https://apis.io/schemas/arthurai/arthurai-agent-registration-response/)
+- [AgentResponse](https://apis.io/schemas/arthurai/arthurai-agent-response/)
+- [AgenticAnnotationAnalyticsResponse](https://apis.io/schemas/arthurai/arthurai-agentic-annotation-analytics-response/)
+- [AgenticExperimentDetail](https://apis.io/schemas/arthurai/arthurai-agentic-experiment-detail/)
+- [AgenticExperimentListResponse](https://apis.io/schemas/arthurai/arthurai-agentic-experiment-list-response/)
+- [AgenticExperimentSummary](https://apis.io/schemas/arthurai/arthurai-agentic-experiment-summary/)
+- [AgenticNotebookDetail](https://apis.io/schemas/arthurai/arthurai-agentic-notebook-detail/)
+- [AgenticNotebookListResponse](https://apis.io/schemas/arthurai/arthurai-agentic-notebook-list-response/)
+- [AgenticNotebookStateResponse](https://apis.io/schemas/arthurai/arthurai-agentic-notebook-state-response/)
+- [AgenticTestCaseListResponse](https://apis.io/schemas/arthurai/arthurai-agentic-test-case-list-response/)
+- [Alert](https://apis.io/schemas/arthurai/arthurai-alert/)
+- [AlertRule](https://apis.io/schemas/arthurai/arthurai-alert-rule/)
+- [AlertRuleSQLValidationResp](https://apis.io/schemas/arthurai/arthurai-alert-rule-sqlvalidation-resp/)
+- [AlertRuleTimelineList](https://apis.io/schemas/arthurai/arthurai-alert-rule-timeline-list/)
+- [ApiKeyResponse](https://apis.io/schemas/arthurai/arthurai-api-key-response/)
+- [ApplicationConfigurationResponse](https://apis.io/schemas/arthurai/arthurai-application-configuration-response/)
+- [ApplicationConfigurationUpdateRequest](https://apis.io/schemas/arthurai/arthurai-application-configuration-update-request/)
+- [AvailableDataset](https://apis.io/schemas/arthurai/arthurai-available-dataset/)
+- [BaseCompletionRequest](https://apis.io/schemas/arthurai/arthurai-base-completion-request/)
+- [Body_upload_certificate_api_v2_demo_certificate_post](https://apis.io/schemas/arthurai/arthurai-body-upload-certificate-api-v2-demo-certificate-post/)
+- [CertificateUploadResponse](https://apis.io/schemas/arthurai/arthurai-certificate-upload-response/)
+- [ChatbotConfigResponse](https://apis.io/schemas/arthurai/arthurai-chatbot-config-response/)
+- [ChatbotConfigUpdateRequest](https://apis.io/schemas/arthurai/arthurai-chatbot-config-update-request/)
+- [ChatbotRequest](https://apis.io/schemas/arthurai/arthurai-chatbot-request/)
+- [ConnectorCheckResult](https://apis.io/schemas/arthurai/arthurai-connector-check-result/)
+- …and 95 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Arthurai Context](https://apis.io/jsonld/arthurai/arthurai-context/)
 
 #### Collections (68)
 
@@ -190,32 +237,68 @@ Postman and Open Collection request collections.
 - [Arthur GenAI Engine Agent Discovery Feature Flags V1 API](https://apis.io/collections/arthurai/open-arthurai-feature-flags-v1-api/)
 - …and 43 more published on APIs.io
 
-#### Overlays (2)
+#### Overlays (73)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
-- [Arthurai Engine Overlay](https://apis.io/overlays/arthurai/arthurai-engine-overlay/)
-- [Arthurai Scope Overlay](https://apis.io/overlays/arthurai/arthurai-scope-overlay/)
+- [ArthurAI Agent Discovery Api Phrasing Overlay](https://apis.io/overlays/arthurai/arthurai-agent-discovery-api-phrasing-overlay/)
+- [ArthurAI Agentic Experiments Api Phrasing Overlay](https://apis.io/overlays/arthurai/arthurai-agentic-experiments-api-phrasing-overlay/)
+- [ArthurAI Agentic Notebooks Api Phrasing Overlay](https://apis.io/overlays/arthurai/arthurai-agentic-notebooks-api-phrasing-overlay/)
+- [ArthurAI Agents V1 Api Phrasing Overlay](https://apis.io/overlays/arthurai/arthurai-agents-v1-api-phrasing-overlay/)
+- [ArthurAI Alert Rules V1 Api Phrasing Overlay](https://apis.io/overlays/arthurai/arthurai-alert-rules-v1-api-phrasing-overlay/)
+- [ArthurAI Alerts V1 Api Phrasing Overlay](https://apis.io/overlays/arthurai/arthurai-alerts-v1-api-phrasing-overlay/)
+- [ArthurAI Api Keys Api Phrasing Overlay](https://apis.io/overlays/arthurai/arthurai-api-keys-api-phrasing-overlay/)
+- [ArthurAI Authorization V1 Api Phrasing Overlay](https://apis.io/overlays/arthurai/arthurai-authorization-v1-api-phrasing-overlay/)
+- [ArthurAI Chatbot Api Phrasing Overlay](https://apis.io/overlays/arthurai/arthurai-chatbot-api-phrasing-overlay/)
+- [ArthurAI Configuration Api Phrasing Overlay](https://apis.io/overlays/arthurai/arthurai-configuration-api-phrasing-overlay/)
+- [ArthurAI Connector Schemas V1 Api Phrasing Overlay](https://apis.io/overlays/arthurai/arthurai-connector-schemas-v1-api-phrasing-overlay/)
+- [ArthurAI Connectors V1 Api Phrasing Overlay](https://apis.io/overlays/arthurai/arthurai-connectors-v1-api-phrasing-overlay/)
+- [ArthurAI Continuous Eval Test Runs Api Phrasing Overlay](https://apis.io/overlays/arthurai/arthurai-continuous-eval-test-runs-api-phrasing-overlay/)
+- [ArthurAI Continuous Evals Api Phrasing Overlay](https://apis.io/overlays/arthurai/arthurai-continuous-evals-api-phrasing-overlay/)
+- [ArthurAI Custom Aggregation Tests V1 Api Phrasing Overlay](https://apis.io/overlays/arthurai/arthurai-custom-aggregation-tests-v1-api-phrasing-overlay/)
+- [ArthurAI Custom Aggregations V1 Api Phrasing Overlay](https://apis.io/overlays/arthurai/arthurai-custom-aggregations-v1-api-phrasing-overlay/)
+- [ArthurAI Dashboards V1 Api Phrasing Overlay](https://apis.io/overlays/arthurai/arthurai-dashboards-v1-api-phrasing-overlay/)
+- [ArthurAI Data Plane Associations V1 Api Phrasing Overlay](https://apis.io/overlays/arthurai/arthurai-data-plane-associations-v1-api-phrasing-overlay/)
+- [ArthurAI Data Planes V1 Api Phrasing Overlay](https://apis.io/overlays/arthurai/arthurai-data-planes-v1-api-phrasing-overlay/)
+- [ArthurAI Data Retrieval V1 Api Phrasing Overlay](https://apis.io/overlays/arthurai/arthurai-data-retrieval-v1-api-phrasing-overlay/)
+- [ArthurAI Datasets Api Phrasing Overlay](https://apis.io/overlays/arthurai/arthurai-datasets-api-phrasing-overlay/)
+- [ArthurAI Datasets V1 Api Phrasing Overlay](https://apis.io/overlays/arthurai/arthurai-datasets-v1-api-phrasing-overlay/)
+- [ArthurAI Default Validation Api Phrasing Overlay](https://apis.io/overlays/arthurai/arthurai-default-validation-api-phrasing-overlay/)
+- [ArthurAI Demo Api Phrasing Overlay](https://apis.io/overlays/arthurai/arthurai-demo-api-phrasing-overlay/)
+- [ArthurAI Discovery Runs V1 Api Phrasing Overlay](https://apis.io/overlays/arthurai/arthurai-discovery-runs-v1-api-phrasing-overlay/)
+- …and 48 more published on APIs.io
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [ArthurAI API Rules](https://apis.io/rules/arthurai/arthurai-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Arthurai Authentication](https://apis.io/security/arthurai/arthurai-authentication/)
-- [Arthurai Domain Security](https://apis.io/security/arthurai/arthurai-domain-security/)
+- [ArthurAI Authentication](https://apis.io/security/arthurai/arthurai-authentication/)
+- [ArthurAI Domain Security](https://apis.io/security/arthurai/arthurai-domain-security/)
 
 #### OAuth scopes (1)
 
 The permissions the API asks for.
 
-- [Arthurai Scopes](https://apis.io/scopes/arthurai/arthurai-scopes/)
+- [ArthurAI Scopes](https://apis.io/scopes/arthurai/arthurai-scopes/)
 
 #### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
-- [Arthurai Plans Pricing](https://apis.io/plans/arthurai/arthurai-plans-pricing/)
-- [Arthurai Price Estimates](https://apis.io/plans/arthurai/arthurai-price-estimates/)
+- [ArthurAI Plans Pricing](https://apis.io/plans/arthurai/arthurai-plans-pricing/)
+- [ArthurAI Price Estimates](https://apis.io/plans/arthurai/arthurai-price-estimates/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [ArthurAI Finops](https://apis.io/finops/arthurai/arthurai-finops/)
 
 ## Where to find this API
 
