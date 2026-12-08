@@ -169,19 +169,23 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [ArthurAI Agentic Access](https://apis.io/agentic-access/arthurai/arthurai-agentic-access/)
 
-#### JSON Schema (120)
+#### JSON Schema (236)
 
 The data models the API reads and writes.
 
 - [AgentRegistrationResponse](https://apis.io/schemas/arthurai/arthurai-agent-registration-response/)
 - [AgentResponse](https://apis.io/schemas/arthurai/arthurai-agent-response/)
 - [AgenticAnnotationAnalyticsResponse](https://apis.io/schemas/arthurai/arthurai-agentic-annotation-analytics-response/)
+- [AgenticAnnotationRequest](https://apis.io/schemas/arthurai/arthurai-agentic-annotation-request/)
+- [AgenticAnnotationResponse](https://apis.io/schemas/arthurai/arthurai-agentic-annotation-response/)
 - [AgenticExperimentDetail](https://apis.io/schemas/arthurai/arthurai-agentic-experiment-detail/)
 - [AgenticExperimentListResponse](https://apis.io/schemas/arthurai/arthurai-agentic-experiment-list-response/)
 - [AgenticExperimentSummary](https://apis.io/schemas/arthurai/arthurai-agentic-experiment-summary/)
 - [AgenticNotebookDetail](https://apis.io/schemas/arthurai/arthurai-agentic-notebook-detail/)
 - [AgenticNotebookListResponse](https://apis.io/schemas/arthurai/arthurai-agentic-notebook-list-response/)
 - [AgenticNotebookStateResponse](https://apis.io/schemas/arthurai/arthurai-agentic-notebook-state-response/)
+- [AgenticPrompt](https://apis.io/schemas/arthurai/arthurai-agentic-prompt/)
+- [AgenticPromptRunResponse](https://apis.io/schemas/arthurai/arthurai-agentic-prompt-run-response/)
 - [AgenticTestCaseListResponse](https://apis.io/schemas/arthurai/arthurai-agentic-test-case-list-response/)
 - [Alert](https://apis.io/schemas/arthurai/arthurai-alert/)
 - [AlertRule](https://apis.io/schemas/arthurai/arthurai-alert-rule/)
@@ -190,15 +194,11 @@ The data models the API reads and writes.
 - [ApiKeyResponse](https://apis.io/schemas/arthurai/arthurai-api-key-response/)
 - [ApplicationConfigurationResponse](https://apis.io/schemas/arthurai/arthurai-application-configuration-response/)
 - [ApplicationConfigurationUpdateRequest](https://apis.io/schemas/arthurai/arthurai-application-configuration-update-request/)
+- [AttestationRecord](https://apis.io/schemas/arthurai/arthurai-attestation-record/)
 - [AvailableDataset](https://apis.io/schemas/arthurai/arthurai-available-dataset/)
 - [BaseCompletionRequest](https://apis.io/schemas/arthurai/arthurai-base-completion-request/)
 - [Body_upload_certificate_api_v2_demo_certificate_post](https://apis.io/schemas/arthurai/arthurai-body-upload-certificate-api-v2-demo-certificate-post/)
-- [CertificateUploadResponse](https://apis.io/schemas/arthurai/arthurai-certificate-upload-response/)
-- [ChatbotConfigResponse](https://apis.io/schemas/arthurai/arthurai-chatbot-config-response/)
-- [ChatbotConfigUpdateRequest](https://apis.io/schemas/arthurai/arthurai-chatbot-config-update-request/)
-- [ChatbotRequest](https://apis.io/schemas/arthurai/arthurai-chatbot-request/)
-- [ConnectorCheckResult](https://apis.io/schemas/arthurai/arthurai-connector-check-result/)
-- …and 95 more published on APIs.io
+- …and 211 more published on APIs.io
 
 #### JSON-LD (1)
 
@@ -311,6 +311,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Pricing](https://www.arthur.ai/pricing)
 - [Sign up](https://engine.platform.arthur.ai/welcome)
 - [Support](https://discord.gg/ZuJuZJucyG)
+- [Changelog](https://docs.arthur.ai/changelog)
 - [Blog](https://www.arthur.ai/blog)
 - [Terms of service](https://www.arthur.ai/terms)
 - [Privacy policy](https://www.arthur.ai/privacy)
@@ -319,18 +320,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 58.4** — strong · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 62.8** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 78.6 |
-| Contract quality | 55.5 |
-| Contract governance | 4.5 |
-| Operational transparency | 34.2 |
-| Developer ergonomics | 56.5 |
-| Access clarity | 76.3 |
+| Discoverability | 73.2 |
+| Contract quality | 57.0 |
+| Contract governance | 18.2 |
+| Operational transparency | 38.1 |
+| Developer ergonomics | 66.1 |
+| Access clarity | 83.0 |
 
-**Agent readiness 42.0** — agent-ready (gated down from agent-native)
+**Agent readiness 41.2** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -343,7 +344,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | verified |
 | OpenAPI Examples | partial |
 | Rate Limit Signal | — |
-| Event Surface Described | yes |
+| Event Surface Described | verified |
 | Agent Skills | derived (partial credit) |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -355,8 +356,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
 | Operation Distinctiveness | mostly (partial credit) |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 31.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 26.4** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/arthurai/](https://apis.io/providers/arthurai/).
 
